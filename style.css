@@ -1,0 +1,215 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Orbitron', sans-serif;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: black;
+    color: white;
+    overflow-x: hidden;
+}
+
+
+/* STARS BACKGROUND */
+
+.stars {
+    position: fixed;
+    width: 100%;
+    height: 100%;
+    background: url("https://www.transparenttextures.com/patterns/stardust.png");
+    animation: moveStars 100s linear infinite;
+    z-index: -1;
+}
+
+@keyframes moveStars {
+    from {
+        background-position: 0 0;
+    }
+    to {
+        background-position: 10000px 5000px;
+    }
+}
+
+
+/* NAVBAR */
+
+header {
+    position: fixed;
+    width: 100%;
+    background: rgba(0, 0, 0, 0.85);
+    padding: 25px 0;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.5);
+    z-index: 10;
+    transition: all 0.3s ease;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 10%;
+}
+
+.logo {
+    font-size: 36px;
+    font-weight: 700;
+}
+
+.logo span {
+    color: #00eaff;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+}
+
+nav ul li {
+    margin-left: 40px;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-size: 20px;
+    font-weight: 700;
+    padding: 10px 15px;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+
+nav ul li a:hover {
+    background: #00eaff;
+    color: black;
+    box-shadow: 0 0 15px #00eaff;
+}
+
+
+/* HERO */
+
+.hero {
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.hero h1 {
+    font-size: 70px;
+    font-weight: 700;
+}
+
+.hero span {
+    color: #00eaff;
+}
+
+.hero p {
+    font-size: 32px;
+    font-weight: 700;
+    margin-top: 10px;
+    color: #00eaff;
+}
+
+.btn {
+    margin-top: 30px;
+    padding: 15px 40px;
+    background: #00eaff;
+    color: black;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: bold;
+    box-shadow: 0 0 20px #00eaff;
+}
+
+
+/* SECTIONS */
+
+section {
+    padding: 120px 10%;
+    text-align: center;
+}
+
+h2 {
+    font-size: 40px;
+    margin-bottom: 40px;
+    color: #00eaff;
+}
+
+p {
+    font-size: 24px;
+    font-weight: 700;
+    line-height: 1.6;
+}
+
+
+/* PROJECTS & SKILLS */
+
+.projects,
+.skills {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 30px;
+}
+
+.card {
+    background: rgba(255, 255, 255, 0.05);
+    padding: 30px;
+    border-radius: 15px;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    transition: 0.3s;
+    text-align: center;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 0 25px #00eaff;
+}
+
+
+/* CONTACT */
+
+form {
+    max-width: 500px;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+}
+
+form input,
+form textarea {
+    padding: 14px;
+    margin-bottom: 15px;
+    border-radius: 8px;
+    border: none;
+}
+
+form textarea {
+    height: 120px;
+}
+
+form button {
+    padding: 14px;
+    background: #00eaff;
+    border: none;
+    border-radius: 8px;
+    font-weight: bold;
+    cursor: pointer;
+    box-shadow: 0 0 15px #00eaff;
+}
+
+
+/* FOOTER */
+
+footer {
+    text-align: center;
+    padding: 30px;
+    color: #aaa;
+}
